@@ -13,7 +13,7 @@
 映匣 → 设置 → 添加订阅 → 从网络添加，填入：
 
 ```
-https://raw.githubusercontent.com/VdoGV/getav-yingxia/main/tvbox.json
+https://raw.githubusercontent.com/VdoGV/getav/main/tvbox.json
 ```
 
 该配置内的 `api` 已指向本仓库的映匣 JS 源，导入后自动拉取。
@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/VdoGV/getav-yingxia/main/tvbox.json
 若播放器支持直接添加 js 源，填入：
 
 ```
-https://raw.githubusercontent.com/VdoGV/getav-yingxia/main/getav-yingxia.js
+https://raw.githubusercontent.com/VdoGV/getav/main/getav-yingxia.js
 ```
 
 ## 二、DreamBy 源
@@ -33,7 +33,7 @@ https://raw.githubusercontent.com/VdoGV/getav-yingxia/main/getav-yingxia.js
 DreamBy → 自定义媒体库 → 导入，填入：
 
 ```
-https://raw.githubusercontent.com/VdoGV/getav-yingxia/main/getav-library.js
+https://raw.githubusercontent.com/VdoGV/getav/main/getav-library.js
 ```
 
 站点无需填写。该版本已带完整注释，并内置播放修正（HLS 分片伪装改写 + 缓存）。
