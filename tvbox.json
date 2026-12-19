@@ -4,7 +4,7 @@
       "key": "getav",
       "name": "GetAV",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/VdoGV/getav-yingxia/main/getav-yingxia.js",
+      "api": "https://raw.githubusercontent.com/VdoGV/getav/main/getav-yingxia.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
